@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "crop-checkmark",
+  "version": "${version}",
+  "name": "Crop Checkmark",
+  "description": "Displays a toggleable checkmark above fully grown crops.",
+  "authors": [
+    "Tony"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.downing.cropcheckmark.CropCheckmarkClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
